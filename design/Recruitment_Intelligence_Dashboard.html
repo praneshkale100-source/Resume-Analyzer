@@ -1,0 +1,808 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruitment Intelligence Dashboard — AetherTalent AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e81b78454a294f29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'electric-blue': '#2573E6',
+        'on-electric-blue': '#060606',
+        'secondary': '#D0BCFF',
+        'on-secondary': '#3C0091',
+        'secondary-container': '#571BC1',
+        'on-secondary-container': '#E9DDFF',
+        'violet-accent': '#8758F2',
+        'on-violet-accent': '#070707',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#080E1D',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#2A3040',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#151B2B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mona Sans"', 'sans-serif'],
+        'headline': ['"Mona Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Enterprise Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 bg-surface-container-lowest border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between min-h-0 lg:min-h-screen p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between px-gutter-sm py-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-gradient-to-br from-primary-container to-secondary flex items-center justify-center text-on-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">neurology</span>
+            </div>
+            <div>
+              <p class="font-headline text-title-lg text-on-surface leading-none">AetherTalent</p>
+              <p class="font-mono text-mono-sm text-primary">AI RECRUITMENT</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary modules" class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" aria-current="page" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded bg-gradient-to-r from-primary-container/20 to-secondary-container/25 border border-primary/30 text-on-surface font-label text-label-lg">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+              <span>Dashboard</span>
+            </span>
+          </a>
+
+          <a href="#resume-analyzer" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+              <span>Resume Analyzer</span>
+            </span>
+          </a>
+
+          <a href="#job-matcher" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">join_inner</span>
+              <span>Job Matcher</span>
+            </span>
+          </a>
+
+          <a href="#batch-screener" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">layers</span>
+              <span>Batch Screener</span>
+            </span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">18</span>
+            </span>
+          </a>
+
+          <a href="#resume-quality-audit" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+              <span>Resume Quality Audit</span>
+            </span>
+          </a>
+
+          <a href="#evaluation-history" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+              <span>Evaluation History</span>
+            </span>
+          </a>
+
+          <a href="#reports-export" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assessment</span>
+              <span>Reports &amp; Export</span>
+            </span>
+          </a>
+
+          <a href="#settings" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              <span>Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer: Pipeline Health & Recruiter Profile -->
+      <div class="hidden lg:flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-on-surface-variant">AI Parser Engine</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active pipeline" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          </div>
+          <p class="font-mono text-mono-sm text-on-surface tabular-nums">v4.2 · 98.4% accuracy</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline text-title-sm">
+            SR
+          </div>
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-on-surface truncate">Sora Takahashi</p>
+            <p class="font-body text-body-sm text-outline truncate">VP Talent Intelligence</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Analytical Workspace -->
+    <main class="flex-1 min-w-0 p-page-margin flex flex-col gap-section">
+
+      <!-- Top Header -->
+      <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+        <div>
+          <h1 class="font-headline text-headline-lg text-on-surface text-balance">Recruitment Intelligence Dashboard</h1>
+          <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+            Active Requisition: <span class="text-primary font-label text-label-lg">Staff ML &amp; Distributed Systems Engineer (REQ-2048)</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-highest hover:border-primary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Export Report</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button id="uploadTriggerBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-lg">Upload Resumes</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- KPI Summary Row -->
+      <section aria-label="Recruitment key metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Total Candidates</h2>
+            <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">group</span>
+          </header>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p id="kpiTotalCandidates" class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">1,482</p>
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">+14.2%</span>
+          </div>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">Screened across 18 active requisitions</p>
+        </article>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Average Match Score</h2>
+            <span class="material-symbols-outlined text-secondary text-headline-sm" aria-hidden="true">analytics</span>
+          </header>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">84.6%</p>
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">+3.8%</span>
+          </div>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">Semantic skill + rubric weighting</p>
+        </article>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Shortlisted Candidates</h2>
+            <span class="material-symbols-outlined text-success text-headline-sm" aria-hidden="true">verified_user</span>
+          </header>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p id="kpiShortlisted" class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">64</p>
+            <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">4.3% rate</span>
+          </div>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">12 candidates awaiting final panel</p>
+        </article>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Resume Quality Audit</h2>
+            <span class="material-symbols-outlined text-tertiary text-headline-sm" aria-hidden="true">fact_check</span>
+          </header>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">89/100</p>
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">98.4% parsed</span>
+          </div>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">PDF, DOCX &amp; TXT extraction health</p>
+        </article>
+      </section>
+
+      <!-- Analytics Charts Row -->
+      <section aria-label="Recruitment analytics charts" class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-stretch">
+
+        <!-- Candidate Match Distribution Donut Chart -->
+        <article class="xl:col-span-5 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-sm text-on-surface">Candidate Match Distribution</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">AI fit tiers across 1,482 evaluated resumes</p>
+            </div>
+            <span class="font-mono text-mono-sm text-primary px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant">LIVE</span>
+          </header>
+
+          <div class="flex flex-col sm:flex-row items-center gap-gutter-lg">
+            <!-- SVG Donut Chart -->
+            <div class="relative w-44 h-44 shrink-0 flex items-center justify-center">
+              <svg viewBox="0 0 160 160" class="w-44 h-44 -rotate-90" role="img" aria-label="Candidate match distribution donut chart">
+                <circle cx="80" cy="80" r="60" fill="none" stroke="#242A3A" stroke-width="18"></circle>
+                <!-- Strong Fit 21% (circumference = 376.99, 21% = 79.17) -->
+                <circle cx="80" cy="80" r="60" fill="none" stroke="#34D399" stroke-width="18" stroke-dasharray="79.17 297.82" stroke-dashoffset="0"></circle>
+                <!-- High Potential 37% (37% = 139.49) -->
+                <circle cx="80" cy="80" r="60" fill="none" stroke="#4D8EFF" stroke-width="18" stroke-dasharray="139.49 237.50" stroke-dashoffset="-79.17"></circle>
+                <!-- Moderate Fit 28% (28% = 105.56) -->
+                <circle cx="80" cy="80" r="60" fill="none" stroke="#8758F2" stroke-width="18" stroke-dasharray="105.56 271.43" stroke-dashoffset="-218.66"></circle>
+                <!-- Below Threshold 14% (14% = 52.78) -->
+                <circle cx="80" cy="80" r="60" fill="none" stroke="#424754" stroke-width="18" stroke-dasharray="52.78 324.21" stroke-dashoffset="-324.22"></circle>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                <span class="font-headline text-headline-md text-on-surface tabular-nums">1,482</span>
+                <span class="font-label text-label-sm text-outline">Evaluated</span>
+              </div>
+            </div>
+
+            <!-- Legend -->
+            <ul class="flex-1 w-full flex flex-col gap-gutter-sm">
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0"></span>
+                  <span>Strong Fit (85–100%)</span>
+                </span>
+                <span class="font-mono text-mono-sm text-on-surface tabular-nums whitespace-nowrap shrink-0">312 · 21%</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                  <span class="w-2.5 h-2.5 rounded-full bg-primary-container shrink-0"></span>
+                  <span>High Potential (70–84%)</span>
+                </span>
+                <span class="font-mono text-mono-sm text-on-surface tabular-nums whitespace-nowrap shrink-0">548 · 37%</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface">
+                  <span class="w-2.5 h-2.5 rounded-full bg-violet-accent shrink-0"></span>
+                  <span>Moderate Fit (50–69%)</span>
+                </span>
+                <span class="font-mono text-mono-sm text-on-surface tabular-nums whitespace-nowrap shrink-0">415 · 28%</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface-variant">
+                  <span class="w-2.5 h-2.5 rounded-full bg-surface-variant shrink-0"></span>
+                  <span>Below Threshold (&lt;50%)</span>
+                </span>
+                <span class="font-mono text-mono-sm text-outline tabular-nums whitespace-nowrap shrink-0">207 · 14%</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Multi-Factor Scoring Weights Bar Chart -->
+        <article class="xl:col-span-7 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-sm text-on-surface">Multi-Factor Scoring Weights</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Active AI evaluation rubric for REQ-2048</p>
+            </div>
+            <button type="button" class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-label text-label-md text-primary hover:border-primary/40 transition-colors duration-state-change">
+              Configure Weights
+            </button>
+          </header>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-on-surface">Technical Skills &amp; Stack Alignment</span>
+                <span class="font-mono text-mono-md text-primary tabular-nums">35%</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r from-primary-container to-secondary" style="width: 35%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-on-surface">Domain Experience &amp; Seniority</span>
+                <span class="font-mono text-mono-md text-primary tabular-nums">25%</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r from-primary-container to-secondary" style="width: 25%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-on-surface">System Architecture &amp; Impact</span>
+                <span class="font-mono text-mono-md text-secondary tabular-nums">20%</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-secondary" style="width: 20%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-on-surface">Education &amp; Certifications</span>
+                <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">10%</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-primary-container" style="width: 10%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-on-surface">Resume Quality &amp; Completeness</span>
+                <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">10%</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-success" style="width: 10%;"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Operational Workspace: Resume Upload + Ranking Table (Left) & Candidate Intelligence Panel (Right) -->
+      <section aria-label="Candidate ranking and profile analysis" class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Column (7/12): Quick Resume Upload + Candidate Ranking Table -->
+        <div class="xl:col-span-7 flex flex-col gap-gutter-md">
+
+          <!-- Resume Upload & Parsing Interface -->
+          <div class="bg-surface-container-low border border-dashed border-primary/40 rounded-md p-gutter-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">cloud_upload</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-title-lg text-on-surface">Quick Resume Analyzer &amp; Parser</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Drop PDF, DOCX, or TXT resumes to extract skills, experience, and AI match scores.</p>
+              </div>
+            </div>
+            <button id="simulateParseBtn" type="button" class="shrink-0 px-gutter-md py-gutter-sm rounded bg-surface-container-high border border-outline-variant text-primary font-label text-label-md hover:border-primary/50 transition-colors duration-state-change">
+              Parse Sample Resume
+            </button>
+          </div>
+
+          <!-- Candidate Ranking & Evaluation Table -->
+          <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-sm text-on-surface">Candidate Ranking &amp; Evaluation</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Select any candidate row to inspect extracted skills and quality audit</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-secondary-container text-on-secondary-container border border-secondary/40 font-label text-label-md transition-colors duration-state-change" data-filter="all">
+                  <span data-design-text-token="label-md">All</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-primary/50 transition-colors duration-state-change" data-filter="shortlisted">
+                  <span data-design-text-token="label-md">Shortlisted</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- COMPONENT: table-interactive -->
+            <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto bg-surface-container-low border border-outline-variant rounded-md">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-container border-b border-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">
+                      <span data-design-text-token="label-md">Rank</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">
+                      <span data-design-text-token="label-md">Candidate</span>
+                    </th>
+                    <th scope="col" aria-sort="descending" class="px-gutter-md py-gutter-sm font-label text-label-md text-primary">
+                      <span data-design-text-token="label-md">AI Match</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">
+                      <span data-design-text-token="label-md">Audit</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">
+                      <span data-design-text-token="label-md">Status</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="candidateTableBody" class="divide-y divide-outline-variant">
+                  <tr data-candidate-id="elena" data-status="shortlisted" class="candidate-row bg-surface-container-high/50 hover:bg-surface-container-high/80 cursor-pointer transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface-variant tabular-nums">#01</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p class="font-title text-title-sm text-on-surface">Elena Rostova</p>
+                      <p class="font-body text-body-sm text-outline">Staff ML Engineer · 8 yrs</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-primary tabular-nums">96%</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant tabular-nums">94/100</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <!-- COMPONENT: badge-success -->
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Shortlisted</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr data-candidate-id="marcus" data-status="shortlisted" class="candidate-row hover:bg-surface-container-high/60 cursor-pointer transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface-variant tabular-nums">#02</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p class="font-title text-title-sm text-on-surface">Marcus Vance</p>
+                      <p class="font-body text-body-sm text-outline">Principal Backend · 10 yrs</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-primary tabular-nums">91%</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant tabular-nums">91/100</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <!-- COMPONENT: badge-success -->
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Shortlisted</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr data-candidate-id="priya" data-status="review" class="candidate-row hover:bg-surface-container-high/60 cursor-pointer transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface-variant tabular-nums">#03</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p class="font-title text-title-sm text-on-surface">Priya Nair</p>
+                      <p class="font-body text-body-sm text-outline">Senior AI Systems · 6 yrs</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-secondary tabular-nums">84%</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant tabular-nums">88/100</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <!-- COMPONENT: badge-warning -->
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Needs Review</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr data-candidate-id="daniel" data-status="review" class="candidate-row hover:bg-surface-container-high/60 cursor-pointer transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-on-surface-variant tabular-nums">#04</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p class="font-title text-title-sm text-on-surface">Daniel Okafor</p>
+                      <p class="font-body text-body-sm text-outline">Distributed Infra · 5 yrs</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-secondary tabular-nums">79%</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant tabular-nums">82/100</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <!-- COMPONENT: badge-warning -->
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Needs Review</span>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column (5/12): Candidate Profile Card + Skill Extraction & Experience Analysis Panel -->
+        <aside aria-label="Selected candidate intelligence" class="xl:col-span-5 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+
+          <!-- Candidate Profile Header -->
+          <div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+            <div class="flex items-center gap-gutter-md">
+              <div id="detailInitials" class="w-12 h-12 rounded-full bg-gradient-to-br from-primary-container to-secondary text-on-primary-container flex items-center justify-center font-headline text-title-lg shrink-0">
+                ER
+              </div>
+              <div>
+                <h2 id="detailName" class="font-headline text-headline-sm text-on-surface">Elena Rostova</h2>
+                <p id="detailRole" class="font-body text-body-sm text-on-surface-variant">Staff ML Engineer · 8 yrs · Zurich, CH</p>
+                <p id="detailEdu" class="font-body text-body-sm text-outline">M.Sc. Computer Science, ETH Zurich</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <span id="detailMatch" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-mono-md tabular-nums">96% Match</span>
+            </div>
+          </div>
+
+          <!-- Skill Extraction Panel -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-title-md text-on-surface">Extracted Skills &amp; Gaps</h3>
+              <span id="detailSkillRatio" class="font-mono text-mono-sm text-primary tabular-nums">11 / 12 matched</span>
+            </div>
+            <div id="detailSkills" class="flex flex-wrap gap-gutter-xs">
+              <!-- COMPONENT: chip-with-icon -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-primary/30 text-primary font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-md">PyTorch</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-primary/30 text-primary font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span>Distributed Training</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-primary/30 text-primary font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span>Kubernetes</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-primary/30 text-primary font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span>CUDA / Triton</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-error-container/60 border border-error/30 text-on-error-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>
+                <span>Missing: Ray Serve</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Experience Analysis -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-surface">Experience Analysis</h3>
+            <p id="detailSummary" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Led multi-node LLM pre-training clusters (512+ H100 GPUs) at DeepScale Labs, cutting checkpoint recovery overhead by 41%.
+            </p>
+          </div>
+
+          <!-- Resume Quality Audit Breakdown -->
+          <div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-title-sm text-on-surface">Resume Quality Audit</h3>
+              <span id="detailAuditScore" class="font-mono text-mono-sm text-success tabular-nums">94 / 100</span>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <div>
+                <p class="font-label text-label-sm text-outline">Completeness</p>
+                <p id="detailCompleteness" class="font-mono text-mono-md text-on-surface tabular-nums">96%</p>
+              </div>
+              <div>
+                <p class="font-label text-label-sm text-outline">Formatting</p>
+                <p id="detailFormatting" class="font-mono text-mono-md text-on-surface tabular-nums">94%</p>
+              </div>
+              <div>
+                <p class="font-label text-label-sm text-outline">Clarity</p>
+                <p id="detailClarity" class="font-mono text-mono-md text-on-surface tabular-nums">92%</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Actions -->
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <button type="button" class="flex-1 px-gutter-md py-gutter-sm rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-highest transition-colors duration-state-change">
+              Full Audit Report
+            </button>
+            <button type="button" class="flex-1 px-gutter-md py-gutter-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              Shortlist Candidate
+            </button>
+          </footer>
+        </aside>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var candidates = {
+        elena: {
+          initials: 'ER',
+          name: 'Elena Rostova',
+          role: 'Staff ML Engineer · 8 yrs · Zurich, CH',
+          edu: 'M.Sc. Computer Science, ETH Zurich',
+          match: '96% Match',
+          skillRatio: '11 / 12 matched',
+          matched: ['PyTorch', 'Distributed Training', 'Kubernetes', 'CUDA / Triton'],
+          missing: ['Ray Serve'],
+          summary: 'Led multi-node LLM pre-training clusters (512+ H100 GPUs) at DeepScale Labs, cutting checkpoint recovery overhead by 41%.',
+          audit: '94 / 100',
+          completeness: '96%',
+          formatting: '94%',
+          clarity: '92%'
+        },
+        marcus: {
+          initials: 'MV',
+          name: 'Marcus Vance',
+          role: 'Principal Backend Architect · 10 yrs · Austin, US',
+          edu: 'B.S. Computer Engineering, UT Austin',
+          match: '91% Match',
+          skillRatio: '10 / 12 matched',
+          matched: ['Go', 'Rust', 'Kubernetes', 'gRPC Mesh'],
+          missing: ['PyTorch', 'CUDA / Triton'],
+          summary: 'Architected high-throughput inference gateways serving 180k req/s with sub-15ms p99 latency at CloudScale.',
+          audit: '91 / 100',
+          completeness: '93%',
+          formatting: '90%',
+          clarity: '90%'
+        },
+        priya: {
+          initials: 'PN',
+          name: 'Priya Nair',
+          role: 'Senior AI Systems Engineer · 6 yrs · Toronto, CA',
+          edu: 'M.A.Sc. Electrical & Computer Eng., U of T',
+          match: '84% Match',
+          skillRatio: '9 / 12 matched',
+          matched: ['PyTorch', 'TensorRT', 'Ray Serve', 'Python'],
+          missing: ['Rust', 'Multi-Node NCCL'],
+          summary: 'Built quantized model serving pipelines and automated evaluation harnesses for enterprise RAG deployments.',
+          audit: '88 / 100',
+          completeness: '90%',
+          formatting: '87%',
+          clarity: '87%'
+        },
+        daniel: {
+          initials: 'DO',
+          name: 'Daniel Okafor',
+          role: 'Distributed Infra Engineer · 5 yrs · London, UK',
+          edu: 'B.Sc. Software Engineering, Imperial College',
+          match: '79% Match',
+          skillRatio: '8 / 12 matched',
+          matched: ['Kubernetes', 'Terraform', 'Go', 'Prometheus'],
+          missing: ['PyTorch', 'CUDA / Triton'],
+          summary: 'Managed GPU scheduling and multi-region observability pipelines across AWS EKS and bare-metal clusters.',
+          audit: '82 / 100',
+          completeness: '85%',
+          formatting: '80%',
+          clarity: '81%'
+        }
+      };
+
+      function selectCandidate(id) {
+        var c = candidates[id];
+        if (!c) return;
+        document.getElementById('detailInitials').textContent = c.initials;
+        document.getElementById('detailName').textContent = c.name;
+        document.getElementById('detailRole').textContent = c.role;
+        document.getElementById('detailEdu').textContent = c.edu;
+        document.getElementById('detailMatch').textContent = c.match;
+        document.getElementById('detailSkillRatio').textContent = c.skillRatio;
+        document.getElementById('detailSummary').textContent = c.summary;
+        document.getElementById('detailAuditScore').textContent = c.audit;
+        document.getElementById('detailCompleteness').textContent = c.completeness;
+        document.getElementById('detailFormatting').textContent = c.formatting;
+        document.getElementById('detailClarity').textContent = c.clarity;
+
+        var skillsEl = document.getElementById('detailSkills');
+        skillsEl.innerHTML = '';
+        c.matched.forEach(function (skill) {
+          var chip = document.createElement('span');
+          chip.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-primary/30 text-primary font-label text-label-md';
+          chip.innerHTML = '<span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span><span>' + skill + '</span>';
+          skillsEl.appendChild(chip);
+        });
+        c.missing.forEach(function (gap) {
+          var chip = document.createElement('span');
+          chip.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-error-container/60 border border-error/30 text-on-error-container font-label text-label-md';
+          chip.innerHTML = '<span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span><span>Missing: ' + gap + '</span>';
+          skillsEl.appendChild(chip);
+        });
+      }
+
+      var rows = document.querySelectorAll('.candidate-row');
+      rows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          rows.forEach(function (r) { r.classList.remove('bg-surface-container-high/50'); });
+          row.classList.add('bg-surface-container-high/50');
+          selectCandidate(row.getAttribute('data-candidate-id'));
+        });
+      });
+
+      var filterChips = document.querySelectorAll('.filter-chip');
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var mode = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-primary/50 transition-colors duration-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-secondary-container text-on-secondary-container border border-secondary/40 font-label text-label-md transition-colors duration-state-change';
+
+          rows.forEach(function (row) {
+            if (mode === 'all' || row.getAttribute('data-status') === mode) {
+              row.classList.remove('hidden');
+            } else {
+              row.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

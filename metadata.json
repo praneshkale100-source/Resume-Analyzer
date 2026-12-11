@@ -1,0 +1,8 @@
+{
+  "name": "AetherTalent AI",
+  "description": "Recruitment Intelligence Dashboard for AI-powered resume parsing, semantic job matching, batch candidate screening, and quality auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports &amp; Export — AetherTalent AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e81b78454a294f29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'electric-blue': '#2573E6',
+        'on-electric-blue': '#060606',
+        'secondary': '#D0BCFF',
+        'on-secondary': '#3C0091',
+        'secondary-container': '#571BC1',
+        'on-secondary-container': '#E9DDFF',
+        'violet-accent': '#8758F2',
+        'on-violet-accent': '#070707',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#080E1D',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#2A3040',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#151B2B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mona Sans"', 'sans-serif'],
+        'headline': ['"Mona Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Enterprise Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 bg-surface-container-lowest border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between min-h-0 lg:min-h-screen p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-gutter-sm py-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-gradient-to-br from-primary-container to-secondary flex items-center justify-center text-on-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">neurology</span>
+            </div>
+            <div>
+              <p class="font-headline text-title-lg text-on-surface leading-none">AetherTalent</p>
+              <p class="font-mono text-mono-sm text-primary">AI RECRUITMENT</p>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="Primary modules" class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+              <span>Dashboard</span>
+            </span>
+          </a>
+
+          <a href="#resume-analyzer" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+              <span>Resume Analyzer</span>
+            </span>
+          </a>
+
+          <a href="#job-matcher" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">join_inner</span>
+              <span>Job Matcher</span>
+            </span>
+          </a>
+
+          <a href="#batch-screener" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">layers</span>
+              <span>Batch Screener</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">18</span>
+            </span>
+          </a>
+
+          <a href="#resume-quality-audit" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+              <span>Resume Quality Audit</span>
+            </span>
+          </a>
+
+          <a href="#evaluation-history" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+              <span>Evaluation History</span>
+            </span>
+          </a>
+
+          <a href="#reports-export" aria-current="page" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded bg-gradient-to-r from-primary-container/20 to-secondary-container/25 border border-primary/30 text-on-surface font-label text-label-lg">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">assessment</span>
+              <span>Reports &amp; Export</span>
+            </span>
+          </a>
+
+          <a href="#settings" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              <span>Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-on-surface-variant">AI Parser Engine</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active pipeline" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          </div>
+          <p class="font-mono text-mono-sm text-on-surface tabular-nums">v4.2 · 98.4% accuracy</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline text-title-sm">
+            SR
+          </div>
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-on-surface truncate">Sora Takahashi</p>
+            <p class="font-body text-body-sm text-outline truncate">VP Talent Intelligence</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Analytical Workspace -->
+    <main class="flex-1 min-w-0 p-page-margin flex flex-col gap-section">
+
+      <!-- Top Header -->
+      <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+        <div>
+          <h1 class="font-headline text-headline-lg text-on-surface text-balance">Reports &amp; Export</h1>
+          <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+            Generate structured candidate evaluation packets, executive hiring summaries, and ATS-ready exports
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-highest hover:border-primary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Export Report</span>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-lg">Upload Resumes</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Report Templates Grid -->
+      <section aria-label="Report templates" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+        <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">summarize</span>
+            <h2 class="font-headline text-title-lg text-on-surface">Executive Hiring Summary</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Top-ranked candidates, match distributions, and panel readiness.</p>
+          </div>
+          <button type="button" class="w-full px-gutter-md py-gutter-xs rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label text-label-md">Generate PDF</button>
+        </article>
+
+        <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-secondary text-headline-sm" aria-hidden="true">table_chart</span>
+            <h2 class="font-headline text-title-lg text-on-surface">Candidate Comparison Matrix</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Side-by-side rubric scores, skill gaps, and experience years.</p>
+          </div>
+          <button type="button" class="w-full px-gutter-md py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md">Export CSV</button>
+        </article>
+
+        <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-success text-headline-sm" aria-hidden="true">fact_check</span>
+            <h2 class="font-headline text-title-lg text-on-surface">Resume Quality Audit Log</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Completeness, formatting scores, and parser confidence metrics.</p>
+          </div>
+          <button type="button" class="w-full px-gutter-md py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md">Export XLSX</button>
+        </article>
+
+        <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-tertiary text-headline-sm" aria-hidden="true">code</span>
+            <h2 class="font-headline text-title-lg text-on-surface">ATS Structured Payload</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Machine-readable JSON schema for Greenhouse &amp; Lever sync.</p>
+          </div>
+          <button type="button" class="w-full px-gutter-md py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md">Export JSON</button>
+        </article>
+      </section>
+
+      <!-- Recent Generated Reports Table -->
+      <section aria-label="Generated reports" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-on-surface">Recent Generated Reports</h2>
+          <span class="font-mono text-mono-sm text-outline">Retention: 90 Days</span>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-surface-container-low border border-outline-variant rounded-md">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">Report Name</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">Requisition</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">Format</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">Generated</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-on-surface-variant">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr class="hover:bg-surface-container-high/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-sm font-title text-title-sm text-on-surface">REQ-2048 Executive Shortlist Packet</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant">REQ-2048</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-primary">PDF</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-outline tabular-nums">Dec 11, 2026</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap">Ready</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-sm font-title text-title-sm text-on-surface">Batch #B-409 Full Ranking Export</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant">REQ-2048</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-secondary">CSV</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-outline tabular-nums">Dec 10, 2026</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap">Ready</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-sm font-title text-title-sm text-on-surface">Q4 Talent Pipeline Skill Gap Audit</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant">ALL-REQ</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant">XLSX</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-outline tabular-nums">Dec 07, 2026</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap">Ready</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
